@@ -1,0 +1,1 @@
+const API_URL = 'http://SEU_IP:3000/api'; // Altere para o IP da sua máquina
